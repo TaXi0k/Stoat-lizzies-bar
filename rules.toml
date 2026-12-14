@@ -1,1 +1,27 @@
 # Lizzie's Bar motd
+[meta]
+server = "Lizzie's Bar"
+enforced_by = ["root", "capri"]
+note = "Rules are NOT provided in any particular order."
+tldr= "Behave yourself and don't be an asshole.We want this server to be a safe place."
+note = "Not knowing the rules doesn'tallow you not to comply with them."
+
+[[rule]]
+id = 0
+title = "Don't be an asshole"
+desc = "Banter, slurs or shitposting are fine; just don't genuinely harass or try to ruin someone's day."
+
+[[rule]]
+id = 1
+title = "Spam and peomotion"
+desc = "Don't flood chats, and avoid advertising yourself where it doesn't fit."
+
+[[rule]]
+id = 2
+title = "Malicious links"
+desc = "By any means don't post URLs to anything considered malicious nor malicious files without **obvious** indication what it is."
+
+[[rule]]
+id = 3
+title = "Wichhunting"
+desc = ""
