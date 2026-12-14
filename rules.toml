@@ -1,16 +1,21 @@
-# Lizzie's Bar motd
 [meta]
 server = "Lizzie's Bar"
 enforced_by = ["root", "capri"]
-note = "Rules are NOT provided in any particular order."
-tldr= "Behave yourself and don't be an asshole.We want this server to be a safe place."
-note = "Not knowing the rules doesn'tallow you not to comply with them."
+tldr = """
+Behave yourself and don't be an asshole.
+We want this server to be a safe place.
+"""
+notes = [
+    "Not knowing the rules doesn't allow you not to comply with them.",
+    "Rules are NOT provided in any particular order."
+]
 
 [[rule]]
 id = 0
 title = "Don't be an asshole"
 desc = """
 Banter, slurs or shitposting are fine; just don't genuinely harass or try to ruin someone's day.
+This rule doesn't exacly apply for NSFW channel, tho still try not to be too much od a bitch.
 """
 
 [[rule]]
@@ -35,4 +40,12 @@ Targeting, dogpiling, digging up and sharing shit on other members of Lizzie's i
 Discussing outside drama, pulling public receipts, or clowning on bad actors is tolerated as long as it stays contained here—no doxxing, no swatting/harassment, and no organizing raids or brigading against off-server targets.
 Technically most of witchhunting is prohibited by Stoat ToS anyway :3
 If you seek serious witchhunting chans still exist, try luck over there.
+"""
+
+[[rule]]
+id = 4
+title = "NSFW content"
+desc = """
+Posting of NSFW content such as images, videos, sounds or even text messages is **only** allowed in #NSFW channel. No there is no voice channel for such things, why would there be.
+Anything illegal (CSAM, non-consensual content, etc.) is, as name suggests, illegal - thus will obviously be banned. 
 """
