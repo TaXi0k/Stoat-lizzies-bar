@@ -9,19 +9,30 @@ note = "Not knowing the rules doesn'tallow you not to comply with them."
 [[rule]]
 id = 0
 title = "Don't be an asshole"
-desc = "Banter, slurs or shitposting are fine; just don't genuinely harass or try to ruin someone's day."
+desc = """
+Banter, slurs or shitposting are fine; just don't genuinely harass or try to ruin someone's day.
+"""
 
 [[rule]]
 id = 1
 title = "Spam and peomotion"
-desc = "Don't flood chats, and avoid advertising yourself where it doesn't fit."
+desc = """
+Don't flood chats, and avoid advertising yourself where it doesn't fit.
+"""
 
 [[rule]]
 id = 2
 title = "Malicious links"
-desc = "By any means don't post URLs to anything considered malicious nor malicious files without **obvious** indication what it is."
+desc = """
+By any means don't post URLs to anything considered malicious nor malicious files without **obvious** indication what it is.
+"""
 
 [[rule]]
 id = 3
-title = "Wichhunting"
-desc = ""
+title = "Witchhunting"
+desc = """
+Targeting, dogpiling, digging up and sharing shit on other members of Lizzie's is strictly prohibited.
+Discussing outside drama, pulling public receipts, or clowning on bad actors is tolerated as long as it stays contained here—no doxxing, no swatting/harassment, and no organizing raids or brigading against off-server targets.
+Technically most of witchhunting is prohibited by Stoat ToS anyway :3
+If you seek serious witchhunting chans still exist, try luck over there.
+"""
