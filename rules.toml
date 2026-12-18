@@ -81,7 +81,7 @@
         title = "Staff & appeals"
         desc = """
         Don't argue mod calls in general chat. Any penalty issued without a reason isn't valid and gets overturned automatically.
-        If you get banned, capri **should** DM you the reason along with the appeal form: https://tally.so/r/RWzrLK
+        If you get banned and pelieve the ban was issued wrongly, you can submit an appean here: <https://tally.so/r/RWzrLK>
         """
 
         [[rules.meta.rule]]
